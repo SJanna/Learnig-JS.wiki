@@ -11,7 +11,7 @@ _JavaScript (JS) es un lenguaje de programación interpretado orientado a objeto
 _Mientas que HTML y CSS se usan para dar formato y estilo a una página web, JavaScript se utiliza para hacerlas interactivas._
 
 
-JavaScript básico
+# JavaScript básico - Primeros pasos
 
 ## Comentarios
 Formato de los comentarios
